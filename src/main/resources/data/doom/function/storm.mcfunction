@@ -1,0 +1,12 @@
+summon lightning_bolt ~8.0 ~ ~0.0
+summon lightning_bolt ~6.9 ~ ~4.0
+summon lightning_bolt ~4.0 ~ ~6.9
+summon lightning_bolt ~0.0 ~ ~8.0
+summon lightning_bolt ~-4.0 ~ ~6.9
+summon lightning_bolt ~-6.9 ~ ~4.0
+summon lightning_bolt ~-8.0 ~ ~0.0
+summon lightning_bolt ~-6.9 ~ ~-4.0
+summon lightning_bolt ~-4.0 ~ ~-6.9
+summon lightning_bolt ~-0.0 ~ ~-8.0
+summon lightning_bolt ~4.0 ~ ~-6.9
+summon lightning_bolt ~6.9 ~ ~-4.0

@@ -1,0 +1,10 @@
+summon tnt ~3.0 ~20 ~0.0 {fuse:60}
+summon tnt ~2.4 ~20 ~1.8 {fuse:60}
+summon tnt ~0.9 ~20 ~2.9 {fuse:60}
+summon tnt ~-0.9 ~20 ~2.9 {fuse:60}
+summon tnt ~-2.4 ~20 ~1.8 {fuse:60}
+summon tnt ~-3.0 ~20 ~0.0 {fuse:60}
+summon tnt ~-2.4 ~20 ~-1.8 {fuse:60}
+summon tnt ~-0.9 ~20 ~-2.9 {fuse:60}
+summon tnt ~0.9 ~20 ~-2.9 {fuse:60}
+summon tnt ~2.4 ~20 ~-1.8 {fuse:60}
